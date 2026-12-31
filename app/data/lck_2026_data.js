@@ -1,6 +1,6 @@
 window.lck2026Data = {
   "metadata": {
-    "generatedAt": "2026-12-30T20:43:38.777Z",
+    "generatedAt": "2026-12-31T17:39:26.462Z",
     "primarySource": "fetched",
     "secondarySource": "fetched",
     "rawPandascoreMatches": 1076,
